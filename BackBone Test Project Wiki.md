@@ -9,6 +9,7 @@ This is my test project. I am trying to learn Bootstrap and BackBone framework. 
 [**Tasks to be done**]
 
 [Issue 1](https://github.com/prateeksri123/BackBone/issues/1) (Create an Navigation Bar)
+
 [Issue 3](https://github.com/prateeksri123/BackBone/issues/3) (Add the Registration page in different template outside the index.html)
 
 [**Tasks Completed**]
