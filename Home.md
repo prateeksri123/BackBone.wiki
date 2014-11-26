@@ -12,5 +12,6 @@ This is my test project. I am trying to learn Bootstrap and BackBone framework. 
 
 [**Tasks Completed**]
 [Issue 1](https://github.com/prateeksri123/BackBone/issues/1) (Create an Navigation Bar) (**Complete**)
+
 [Issue 2](https://github.com/prateeksri123/BackBone/issues/2) (Create Register User Screen) (**Complete**)
 
