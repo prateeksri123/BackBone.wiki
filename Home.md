@@ -10,6 +10,12 @@ This is my test project. I am trying to learn Bootstrap and BackBone framework. 
 
 [Issue 3](https://github.com/prateeksri123/BackBone/issues/3) (Add the Registration page in different template outside the index.html)
 
+[Issue 6](https://github.com/prateeksri123/BackBone/issues/6) (Create Edit event screen for editing user details).
+
+[Issue 7](https://github.com/prateeksri123/BackBone/issues/7) (Create change password screen screen for editing user details).
+
+[Issue 8](https://github.com/prateeksri123/BackBone/issues/8) (Implement sign out functionality).
+
 [**Tasks Completed**]
 
 [Issue 1](https://github.com/prateeksri123/BackBone/issues/1) (Create an Navigation Bar) (**Complete**)
